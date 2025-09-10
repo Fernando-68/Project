@@ -1,0 +1,45 @@
+/*reset*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}  
+    body{
+    height: 100vh;
+    background-color: rgb(236, 11, 11);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+    h1{
+    font-size: 120px;
+    text-align: center;
+    text-shadow: 2px 2px 5px orange;
+    color: black;
+}
+h2{
+    text-align: center;
+    font-size: 48px;
+    font-weight: 100;
+    text-shadow: 2px 2px 5px orange;
+}
+.destaque{
+    background-color: black;
+    color: white;
+    padding: 8px 32px;
+}
+.destaque:hover{
+    padding: 8px 148px;
+}
+Img{
+  display: block;
+  margin: auto;
+  width: 100%;
+  height: 67%;
+
+}
+div {
+  display: flex;
+  justify-content: center;
+  height: 850px;
+}
